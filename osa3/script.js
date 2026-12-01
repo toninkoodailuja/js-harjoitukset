@@ -65,3 +65,18 @@ const tervehdi = (nimi, kieli = navigator.language) => {
 
 console.log(navigator.language); // esim. "fi-FI"
 console.log(tervehdi("Aino"));   // Hei, Aino!
+
+// Tehtävä 4: FizzBuzz
+
+// Tulostetaan luvut 1-30
+for (let i=1; i<=30; i++) {
+  console.log(i);
+  if(i%3===0) console.log("Fizz");
+}
+
+
+
+
+
+
+
