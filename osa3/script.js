@@ -74,6 +74,9 @@ for (let i=1; i<=30; i++) {
   if(i%3===0) console.log("Fizz");
 }
 
+// Tehtävä 5: Puuttuvat tiedot
+
+// Katso https://ollijkeuda.github.io/ohjelmointi-1/javascript-perusteet/osa-4-taulukot-ja-oliot.html#oliot
 
 
 
