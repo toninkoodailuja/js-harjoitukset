@@ -11,11 +11,16 @@ otsikko.textContent = "Viikon ostokset";
 ohje.classList.toggle("piilotettu", true); 
 
 // Tehtävä 2: Hinnat näkyviin
-
+let summa=0;
 for (const li of kohteet) {
   const hinta = Number(li.dataset.hinta);
+  summa=summa+hinta;
   li.textContent += ` (${hinta.toFixed(2)} €)`;
 }
+
+const p = document.createElement("p");
+p.textContent = summa;
+document.body.appendChild(p);
 
 
 // Tehtävä 3: Kallein tuote

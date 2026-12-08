@@ -28,6 +28,7 @@ console.table(edullisemmat(3));
 // Tehtävä 3: Keskihinta
 const summa = tuotteet.reduce((yht, t) => yht + t.hinta, 0);
 console.log(summa.toFixed(2));
+// Keskihinta summasta lasketaan seuraavaksi
 
 // Tehtävä 4: Järjestys - alku
 const hinnanMukaan = tuotteet.toSorted((a, b) => a.hinta - b.hinta);
