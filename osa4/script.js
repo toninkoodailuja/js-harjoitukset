@@ -28,3 +28,10 @@ console.table(edullisemmat(3));
 // Tehtävä 3: Keskihinta
 const summa = tuotteet.reduce((yht, t) => yht + t.hinta, 0);
 console.log(summa.toFixed(2));
+
+// Tehtävä 4: Järjestys - alku
+const hinnanMukaan = tuotteet.toSorted((a, b) => a.hinta - b.hinta);
+
+// Tehtävä 5: Kategoriat
+const ryhmat = Object.groupBy(tuotteet, (t) => t.kategoria);
+console.table(ryhmat);
