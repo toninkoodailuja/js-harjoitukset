@@ -37,3 +37,11 @@ const ryhmat = Object.groupBy(tuotteet, (t) => t.kategoria);
 console.table(ryhmat);
 
 // Tehtävä 6: Hinnankorotus
+const kaikki = [...tuotteet, {}];
+
+const korotetut = kaikki.map((t) => ({
+    ...t,
+    hinta: t.hinta * 1.1
+}));
+
+console.table(korotetut);

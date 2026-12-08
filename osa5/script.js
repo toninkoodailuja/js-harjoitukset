@@ -19,3 +19,6 @@ kohteet.forEach((li) => {
     //lista.textContent(`${nimi} - ${hinta} €`);
 });
 
+// Tehtävä 3: Kallein tuote
+//kohteet = document.querySelectorAll("#lista li");
+
