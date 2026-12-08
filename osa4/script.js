@@ -24,3 +24,7 @@ function edullisemmat(raja){
   return halvat;
 }
 console.table(edullisemmat(3));
+
+// Tehtävä 3: Keskihinta
+const summa = tuotteet.reduce((yht, t) => yht + t.hinta, 0);
+console.log(summa.toFixed(2));
