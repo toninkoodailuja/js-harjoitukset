@@ -6,8 +6,15 @@ const ensimmainen = document.querySelector("#lista li");
 // Kaikki osumat NodeList-kokoelmana
 const kohteet = document.querySelectorAll("#lista li");
 
-kohteet.forEach((li) => console.log(li.textContent));
-
 // Tehtävä 1: Otsikko ja ohje
 otsikko.textContent = "Viikon ostokset";
 ohje.classList.toggle("piilotettu", true); 
+
+// Tehtävä 2: Hinnat näkyviin - Aluksi Consoleen
+kohteet.forEach((li) => {
+    const nimi = li.textContent;
+    const hinta = li.dataset.hinta;
+
+    console.log(`${nimi} - ${hinta} €`);
+});
+
