@@ -16,5 +16,6 @@ kohteet.forEach((li) => {
     const hinta = li.dataset.hinta;
 
     console.log(`${nimi} - ${hinta} €`);
+    //lista.textContent(`${nimi} - ${hinta} €`);
 });
 
