@@ -35,3 +35,5 @@ const hinnanMukaan = tuotteet.toSorted((a, b) => a.hinta - b.hinta);
 // Tehtävä 5: Kategoriat
 const ryhmat = Object.groupBy(tuotteet, (t) => t.kategoria);
 console.table(ryhmat);
+
+// Tehtävä 6: Hinnankorotus
