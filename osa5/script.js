@@ -10,14 +10,13 @@ const kohteet = document.querySelectorAll("#lista li");
 otsikko.textContent = "Viikon ostokset";
 ohje.classList.toggle("piilotettu", true); 
 
-// Tehtävä 2: Hinnat näkyviin - Aluksi Consoleen
-kohteet.forEach((li) => {
-    const nimi = li.textContent;
-    const hinta = li.dataset.hinta;
+// Tehtävä 2: Hinnat näkyviin
 
-    console.log(`${nimi} - ${hinta} €`);
-    //lista.textContent(`${nimi} - ${hinta} €`);
-});
+for (const li of kohteet) {
+  const hinta = Number(li.dataset.hinta);
+  li.textContent += ` (${hinta.toFixed(2)} €)`;
+}
+
 
 // Tehtävä 3: Kallein tuote
 //kohteet = document.querySelectorAll("#lista li");
