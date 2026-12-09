@@ -24,5 +24,11 @@ document.body.appendChild(p);
 
 
 // Tehtävä 3: Kallein tuote
-//kohteet = document.querySelectorAll("#lista li");
+
+const tuoteHinnat = document.querySelectorAll("#lista li");
+
+const jarjestetyt = Array.from(tuoteHinnat)
+    .toSorted((a, b) => Number(b.dataset.hinta) - Number(a.dataset.hinta));
+
+jarjestetyt[0].classList.add("korostettu");
 

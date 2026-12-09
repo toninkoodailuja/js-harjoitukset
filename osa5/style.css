@@ -6,3 +6,8 @@
 .piilotettu {
   display: none;
 }
+
+.korostettu {
+    background-color: yellow;
+    font-weight: bold;
+}
