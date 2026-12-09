@@ -27,6 +27,8 @@ let marks=0;
 syote.addEventListener("keyup", function () {
     marks = syote.value.length;
     if(marks>50) console.log("Yli 50");
+    else console.log("Alle 50");
 });
 
-// Vielä JS ja CSS siten, että teksti muuttuu red, kun merkkejä yli 50
+// Vielä JS ja CSS siten, että teksti muuttuu red, kun merkkejä yli 50 ja
+// tekstikenttä, jonka alla lukee 0 / 50 merkkiä. Päivitä teksti jokaisella näppäilyllä. 
