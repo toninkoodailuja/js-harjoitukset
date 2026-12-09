@@ -17,10 +17,16 @@ miinus.addEventListener("click", () => {
   laskuri.textContent = `Klikkauksia: ${klikkaukset}`;
 });
 
+nollaa.addEventListener("click", () => {
+  laskuri.textContent = `Klikkauksia: ${0}`;
+});
+
 // Tehtävä 2: Merkkilaskuri
 
-textField.addEventListener("keyup", function () {
-    marks.textContent = textField.value.length;
+let marks=0;
+syote.addEventListener("keyup", function () {
+    marks = syote.value.length;
+    if(marks>50) console.log("Yli 50");
 });
 
 // Vielä JS ja CSS siten, että teksti muuttuu red, kun merkkejä yli 50
