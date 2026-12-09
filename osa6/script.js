@@ -12,6 +12,11 @@ nappi.addEventListener("click", () => {
 // Tähän kaksi kuuntelijaa samalla logiikalla. esim.
 // nollaa.addEventListener ...
 
+miinus.addEventListener("click", () => {
+  if(klikkaukset>=1) klikkaukset--;
+  laskuri.textContent = `Klikkauksia: ${klikkaukset}`;
+});
+
 // Tehtävä 2: Merkkilaskuri
 
 textField.addEventListener("keyup", function () {
