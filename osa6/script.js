@@ -65,3 +65,27 @@ lista.addEventListener("click", function(e) {
     p.textContent = e.target.textContent;
   }
 });
+
+// Tehtävä 5
+
+const h1 = document.querySelector("h1");
+let size = 40;
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "-") {
+        size -= 2;
+        h1.style.fontSize = `${size}px`;
+  }
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "+") {
+        size += 2;
+  }
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "0") {
+        size === 40;
+  }
+});
