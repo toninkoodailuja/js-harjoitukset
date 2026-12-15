@@ -34,5 +34,10 @@ syote.addEventListener("keyup", function () {
     else console.log("Alle 50");
 });
 
-// Vielä JS ja CSS siten, että teksti muuttuu red, kun merkkejä yli 50 ja
-// tekstikenttä, jonka alla lukee 0 / 50 merkkiä. Päivitä teksti jokaisella näppäilyllä. 
+
+// Tehtävä 3: Teemanvaihto - Katso myös HTML ja CSS
+const teemaNappi = document.querySelector("#teemaNappi");
+
+teemaNappi.addEventListener("click", () => {
+  document.body.classList.toggle("tumma");
+});
