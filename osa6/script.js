@@ -26,7 +26,11 @@ nollaa.addEventListener("click", () => {
 let marks=0;
 syote.addEventListener("keyup", function () {
     marks = syote.value.length;
-    if(marks>50) console.log("Yli 50");
+    if(marks>50)
+      {
+         syote.classList.add("yli50");
+         console.log("Yli 50");
+      } 
     else console.log("Alle 50");
 });
 
